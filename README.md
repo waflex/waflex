@@ -1,7 +1,7 @@
 # ¡Hola, soy Jonathan! 👋  
 
 ### 💻 Sobre mí  
-Soy un desarrollador fullstack apasionado por crear soluciones tecnológicas innovadoras. Cuando no estoy programando, me encontrarás viendo carreras de Fórmula 1 🏎️⚡ o tocando riff de rock en mi guitarra eléctrica 🎸.  
+Soy un desarrollador fullstack apasionado por crear soluciones tecnológicas innovadoras. Cuando no estoy programando, me encontrarás viendo carreras de Fórmula 1 🏎️⚡ o tocando riff de rock 🎸.  
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=30F700&multiline=true&width=435&lines=Si+la+vida+fuese+a+base+de+c%C3%B3digos;nuestras+manos+ser%C3%ADan+el+compilador)](https://git.io/typing-svg)
 

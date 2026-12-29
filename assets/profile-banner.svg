@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 240" role="img" aria-labelledby="title desc">
+<title id="title">Jonathan Rojas — Ingeniero en Informática</title>
+<desc id="desc">Identidad en azul petróleo y cian de JRT Dev. Soporte TI, infraestructura, desarrollo y automatización.</desc>
+<rect width="1080" height="240" rx="12" fill="#050D21"/>
+<path d="M0 239H1080" stroke="#23B9DC" stroke-width="2"/>
+<g fill="none" stroke="#1b3955" stroke-width="1.5">
+<path d="M790 0v42h105v48h140v150M836 0v24h105v34h139M728 240v-45h79v-38h108V97h165"/>
+<path d="M968 0v29h110M1080 185h-62v-35h-74v-38h-94" stroke="#25617b"/>
+<circle cx="895" cy="90" r="4" fill="#23B9DC"/><circle cx="807" cy="157" r="4" fill="#23B9DC"/><circle cx="1018" cy="185" r="4" fill="#23B9DC"/>
+</g>
+<path d="M46 44v150" stroke="#23B9DC" stroke-width="4" stroke-linecap="round"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="74" y="65" font-size="16" letter-spacing="4" fill="#60D4EA" font-weight="700">JRT DEV  /  CHILE</text>
+<text x="72" y="124" font-size="49" letter-spacing="-1.8" fill="#F3F8FF" font-weight="700">Jonathan Rojas</text>
+<text x="74" y="161" font-size="25" fill="#C7D9EE">Ingeniero en Informática</text>
+<text x="74" y="197" font-size="16" fill="#91AEC9">Soporte TI · Infraestructura · Full Stack · Automatización</text>
+</g>
+<g transform="translate(895 55)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="125" height="125" rx="22" fill="#0D1B33" stroke="#2A6686" stroke-width="2"/>
+<path d="m43 38-25 24 25 24m39-48 25 24-25 24" stroke="#5DD0E5" stroke-width="7"/>
+<path d="M72 34 54 91" stroke="#E4F4FF" stroke-width="7"/>
+</g>
+</svg>

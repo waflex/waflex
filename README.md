@@ -26,7 +26,6 @@ Fuera del código: viendo Fórmula 1, tocando riffs de rock y jugando Dungeons &
 | **[FichaVet](https://github.com/waflex/Ficha-Vet/tree/develop)** | Fichas clínicas veterinarias para prácticas supervisadas: recepción, boxes, SOAP, revisión docente y controles. | [Demo ↗](https://jrtdev.cl/fichavet/) |
 | **[Inventory Management](https://github.com/waflex/InventoryManagement/tree/develop)** | Gestión de abastecimiento interno, solicitudes, reservas de stock y trazabilidad de entregas. | [Demo ↗](https://jrtdev.cl/inventario/) |
 | **[El Tablero](https://github.com/waflex/el-tablero)** | Herramienta para DMs: constructor de encuentros de D&D 5e y simulador de combate. | [Web ↗](https://el-tablero-tau.vercel.app/) |
-
 | **[EpiCL Web](https://github.com/waflex/EpiCL-web)** | Fanpage de la comunidad chilena de EPIC: The Musical, con información de la comunidad y sus eventos. | [Código ↗](https://github.com/waflex/EpiCL-web) |
 | **[BardoPromedio Bot](https://github.com/waflex/BardoPromedio_Bot)** | Bot de Discord con noticias RSS y utilidades para comunidades. | [Código ↗](https://github.com/waflex/BardoPromedio_Bot) |
 

@@ -1,33 +1,51 @@
-# ¡Hola, soy Jonathan! 👋  
+<div align="center">
 
-### 💻 Sobre mí  
-Soy un desarrollador fullstack apasionado por crear soluciones tecnológicas innovadoras. Cuando no estoy programando, me encontrarás viendo carreras de Fórmula 1 🏎️⚡ o tocando riff de rock 🎸.  
+<img src="assets/profile-banner.svg" alt="Hola, soy Jonathan. También me dicen Wafle. Código útil, experimentos y un poco de D&amp;D." width="100%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=30F700&multiline=true&width=435&lines=Si+la+vida+fuese+a+base+de+c%C3%B3digos;nuestras+manos+ser%C3%ADan+el+compilador)](https://git.io/typing-svg)
+[![Portafolio](https://img.shields.io/badge/jrtdev.cl-0D1B33?style=flat-square&logo=googlechrome&logoColor=5DD0E5)](https://jrtdev.cl/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathanrojast/)
+[![Contacto](https://img.shields.io/badge/Contacto-0D1B33?style=flat-square&logo=maildotru&logoColor=5DD0E5)](mailto:contact@jrtdev.cl)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=waflex&size_weight=0.5&count_weight=0.5)
-![Trofeos](https://github-profile-trophy.vercel.app/?username=waflex&theme=onedark&margin-w=15&no-frame=true)
+</div>
 
----
+## Un poco sobre mí
 
-## 🚀 Tecnologías  
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
+Soy ingeniero en informática, desarrollador y curioso por naturaleza. He trabajado en soporte TI, infraestructura, desarrollo de software y docencia. Me gusta entender qué hay detrás de las cosas, no solo hacer que funcionen.
 
----
+Tengo una debilidad por automatizar lo repetitivo, autohospedar servicios y probar ideas que se me ocurren mientras juego D&D. Algunos proyectos nacen para resolver un problema real; otros, por pura curiosidad. Por eso este GitHub es una mezcla de aplicaciones, scripts y experimentos.
 
-## 🌟 Proyectos Destacados  
-### 🩺 [FichaVet](https://github.com/waflex/Ficha-Vet)  
-Sistema de gestión veterinaria con historiales clínicos digitales y seguimiento de pacientes.  
+Fuera del código: Fórmula 1, rock y Dungeons & Dragons 🎸 🎲
 
-### 📊 [EpiCl-Web](https://github.com/waflex/EpiCL-web)  
-Fanpage para la comunidad de Epic The Musical en chile, donde se presentan como funciona la comunidad y los distintos eventos que ocurren dentro del pais
+## Proyectos que vale la pena mirar
 
----
+| Proyecto | ¿Qué hace? | Pruébalo |
+| :--- | :--- | :--- |
+| **[MiRúbrica](https://github.com/waflex/rubrica-nota)** | Rúbricas para docentes, cálculo de notas con la escala chilena, importación, exportación y tutorial interactivo. | [Web ↗](https://rubrica-nota.vercel.app/) |
+| **[FichaVet](https://github.com/waflex/Ficha-Vet/tree/develop)** | Fichas clínicas veterinarias para prácticas supervisadas: recepción, boxes, SOAP, revisión docente y controles. | [Demo ↗](https://jrtdev.cl/fichavet/) |
+| **[Inventory Management](https://github.com/waflex/InventoryManagement/tree/develop)** | Gestión de abastecimiento interno, solicitudes, reservas de stock y trazabilidad de entregas. | [Demo ↗](https://jrtdev.cl/inventario/) |
+| **[El Tablero](https://github.com/waflex/el-tablero)** | Herramienta para DMs: constructor de encuentros de D&D 5e y simulador de combate. | [Web ↗](https://el-tablero-tau.vercel.app/) |
 
-## 📫 ¡Conectemos!  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/jonathan-rojas-532b9a146])
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathan.rojas.asc@gmail.com)
+Las demos de inventario y FichaVet utilizan datos ficticios. Si te interesa cómo están hechas, puedes revisar su código.
+
+## Lo que uso para construir cosas
+
+| Área | Herramientas |
+| :--- | :--- |
+| **Frontend** | React · Next.js · Astro · JavaScript / TypeScript · CSS · Tailwind |
+| **Backend** | Node.js · Express · Python · FastAPI · PHP |
+| **Datos** | PostgreSQL · MySQL · MongoDB · Firebase |
+| **Infraestructura** | Linux · Docker · Nginx · Git · Redes |
+| **Soporte TI** | Windows · Microsoft 365 · Active Directory · Moodle |
+
+No me caso con un único stack: prefiero elegir lo que resuelva mejor el problema.
+
+## También por diversión
+
+- **[BardoPromedio](https://github.com/waflex/BardoPromedio_Bot)** — bot de Discord con moderación, RSS y utilidades para comunidades.
+- Me gusta explorar cómo llevar las herramientas de los juegos de rol a la web, y siempre hay algún proyecto o script en proceso.
+
+## ¿Conversamos?
+
+Si quieres saber más de mi experiencia o de lo que hago en [JRT Dev](https://jrtdev.cl/), puedes pasar por mi portafolio. También me encuentras en [LinkedIn](https://www.linkedin.com/in/jonathanrojast/) o en [contact@jrtdev.cl](mailto:contact@jrtdev.cl).
+
+<sub>Gracias por pasar por aquí. — Wafle</sub>

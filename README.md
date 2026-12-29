@@ -62,7 +62,10 @@ Las demos de inventario y FichaVet utilizan datos ficticios. Si te interesa cóm
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Moodle](https://img.shields.io/badge/Moodle-F98012?style=for-the-badge&logo=moodle&logoColor=white)
 
-Windows · Microsoft 365 · Active Directory · Redes
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logoColor=white)
+![Redes](https://img.shields.io/badge/Redes-167C80?style=for-the-badge&logoColor=white)
 
 No me caso con un único stack: prefiero elegir lo que resuelva mejor el problema.
 

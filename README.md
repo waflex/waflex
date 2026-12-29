@@ -16,7 +16,7 @@ Tengo una debilidad por automatizar lo repetitivo, autohospedar servicios y prob
 
 Fuera del código: viendo Fórmula 1, tocando riffs de rock y jugando Dungeons & Dragons. 🏎️ 🎸 🎲
 
-> Si la vida fuese a base de códigos, nuestras manos serían el compilador.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=30F700&multiline=true&width=435&lines=Si+la+vida+fuese+a+base+de+c%C3%B3digos;nuestras+manos+ser%C3%ADan+el+compilador)](https://git.io/typing-svg)
 
 ## Proyectos que vale la pena mirar
 
